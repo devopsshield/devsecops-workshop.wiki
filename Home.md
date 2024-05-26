@@ -3,6 +3,7 @@ Welcome to the oss-pygoat-devsecops wiki!
 1. codeql
 ![image](https://github.com/devopsshield/oss-pygoat-devsecops/assets/112144174/6dad4e1d-fda7-428b-ae67-45d26452f7f9)
 ![image](https://github.com/devopsshield/oss-pygoat-devsecops/assets/112144174/98595a1d-2aea-4dbd-820b-e537f0821efb)
-1. gitleaks - need a license
+1. gitleaks - need a license signup https://gitleaks.io/products.html
+![image](https://github.com/devopsshield/oss-pygoat-devsecops/assets/112144174/e2c79957-e0b7-4eb6-86b7-78e99f34993e)
 
 
